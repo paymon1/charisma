@@ -1,183 +1,73 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>کاریزما: جامع‌ترین پلتفرم سرمایه‌گذاری و بیمه</title>
-    <!-- Load Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Configure Tailwind for Persian fonts and custom colors -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'Tahoma', 'Vazirmatn', 'sans-serif'],
-                    },
-                    colors: {
-                        'karizma-primary': '#4f46e5', // Indigo 600
-                        'karizma-light': '#6366f1',  // Indigo 500
-                        'karizma-dark': '#3730a3',   // Indigo 800
-                        'karizma-accent': '#10b981', // Emerald 500
-                    },
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Ensuring proper font display for Persian text */
-        body {
-            font-family: 'Vazirmatn', 'Tahoma', 'Inter', sans-serif;
-            background-color: #f9fafb; /* Light Gray Background */
-        }
-        .text-justify-fa {
-            text-align: justify;
-            hyphens: auto;
-        }
-        /* Custom Shadow for a premium look */
-        .card-shadow {
-            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        }
-        /* Gradient Button */
-        .btn-primary {
-            background: linear-gradient(135deg, #6366f1, #4f46e5);
-            transition: all 0.3s ease;
-        }
-        .btn-primary:hover {
-            background: linear-gradient(135deg, #4f46e5, #3730a3);
-            transform: translateY(-2px);
-            box-shadow: 0 8px 15px rgba(79, 70, 229, 0.4);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="معرفی کوتاه خدمات کاریزما؛ ورود به پلتفرم و دسترسی به امکان خرید مس به‌صورت کاغذی.">
+  <title>کاریزما | سرمایه‌گذاری ساده‌تر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#0b1422;--panel:#142238;--panel2:#192b43;--text:#f4f6fa;--muted:#aab7c8;--gold:#e8bd72;--copper:#d88962;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 80% 0%,#263650 0,transparent 42%),var(--bg);color:var(--text);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(100% - 36px,920px);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.08rem}
+    .mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#f1d49c,#bd8746);color:#172337;font-weight:900}
+    .tag{font-size:.82rem;color:var(--muted)}
+    main{padding:54px 0 76px}
+    .intro{text-align:center;max-width:680px;margin:0 auto 42px}
+    .eyebrow{display:inline-block;color:var(--gold);font-size:.85rem;font-weight:600;letter-spacing:.02em}
+    h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.35;margin:13px 0 14px;font-weight:800}
+    .intro p{margin:0;color:var(--muted);font-size:1.05rem}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card{position:relative;overflow:hidden;padding:28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(155deg,var(--panel2),var(--panel));min-height:290px;display:flex;flex-direction:column;align-items:flex-start}
+    .card:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;left:-85px;top:-95px;background:rgba(255,255,255,.035)}
+    .icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:1.45rem;margin-bottom:18px;background:rgba(232,189,114,.13);color:var(--gold)}
+    .copper .icon{background:rgba(216,137,98,.14);color:var(--copper)}
+    h2{font-size:1.35rem;margin:0 0 8px}
+    .card p{color:var(--muted);font-size:.94rem;margin:0 0 24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;padding:11px 20px;border-radius:12px;background:var(--gold);color:#182337;font-weight:700;transition:transform .2s,filter .2s}
+    .copper .btn{background:var(--copper);color:#211811}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+    .fine{margin:28px auto 0;max-width:690px;text-align:center;color:#8291a5;font-size:.78rem}
+    footer{border-top:1px solid var(--line);padding:20px 0;color:#8291a5;font-size:.8rem;text-align:center}
+    @media(max-width:650px){header{padding:20px 0}.tag{font-size:.72rem}main{padding:38px 0 54px}.cards{grid-template-columns:1fr}.card{min-height:250px;padding:24px}.intro{margin-bottom:30px}}
+  </style>
 </head>
-
-<body class="font-sans text-gray-800">
-
-    <div class="min-h-screen flex flex-col items-center">
-        <!-- Main Container -->
-        <main class="w-full max-w-5xl px-4 py-8 md:py-12 space-y-16">
-
-            <!-- 1. Hero Section & Main CTA -->
-            <section class="text-center space-y-6 bg-white p-8 md:p-12 rounded-2xl card-shadow">
-                <h1 class="text-4xl md:text-5xl font-extrabold text-karizma-dark">
-                    آینده مالی خود را با <b class="text-karizma-primary">کاریزما</b> بسازید
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto">
-                    از طلای کم‌ریسک تا سهام پربازده، هر آنچه برای <b>رشد و مدیریت دارایی</b> خود نیاز دارید، در یک پلتفرم پیشرفته موجود است.
-                </p>
-
-                <a href="https://axon.charisma.ir/l?mRef=10h6a3" target="_blank" class="inline-block px-12 py-4 text-lg md:text-xl font-bold text-white rounded-full btn-primary shadow-lg uppercase tracking-wider">
-                    شروع سرمایه‌گذاری با کد معرف من
-                </a>
-                <p class="text-sm text-karizma-primary pt-2">
-                    <b class="font-semibold">کد معرف شما: 10h6a3</b> - فرصت‌های ویژه‌ و پشتیبانی ۲۴/۷
-                </p>
-            </section>
-
-            <!-- 2. Section: Investment Pillars (سرمایه‌گذاری) -->
-            <section class="space-y-10">
-                <h2 class="text-3xl md:text-4xl font-bold text-center text-karizma-dark border-b-4 border-karizma-accent pb-3 max-w-xl mx-auto">
-                    حرفه‌ای‌ترین ابزارهای رشد ثروت
-                </h2>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    
-                    <!-- Card 1: Fixed Income & Gold -->
-                    <div class="bg-white p-6 rounded-xl card-shadow space-y-4">
-                        <div class="text-karizma-primary text-3xl">💰</div>
-                        <h3 class="text-xl font-bold text-karizma-dark">امنیت و سود روزشمار</h3>
-                        <p class="text-gray-600 text-justify-fa text-base">
-                            برای آن دسته از سرمایه‌گذارانی که به دنبال حفظ ارزش پول و کسب درآمدی ثابت و مطمئن هستند، صندوق‌های <b>درآمد ثابت</b> و طرح‌های <b>طلا و نقره</b> کاریزما بهترین گزینه است. سرمایه‌گذاری شما با تضمین <b>اصل سرمایه</b> همراه بوده و سود آن به صورت روزشمار محاسبه می‌شود. حتی می‌توانید با مبالغ بسیار کم (شروع از $۱۰$ هزار تومان) فعالیت خود را آغاز کرده و مطمئن باشید که پول‌های راکد شما هرگز بی‌استفاده نمی‌ماند. این روش جایگزینی بسیار سودآورتر از سپرده‌های بانکی برای شما خواهد بود.
-                        </p>
-                    </div>
-
-                    <!-- Card 2: Stocks & Brokerage -->
-                    <div class="bg-white p-6 rounded-xl card-shadow space-y-4">
-                        <div class="text-karizma-primary text-3xl">📈</div>
-                        <h3 class="text-xl font-bold text-karizma-dark">معاملات حرفه‌ای سهام و بورس</h3>
-                        <p class="text-gray-600 text-justify-fa text-base">
-                            آزادی عمل در بازار سهام با کارگزاری کاریزما معنا پیدا می‌کند. از <b>سامانه‌های معاملاتی سریع و ایمن</b> ما استفاده کنید که مجهز به جدیدترین فناوری‌های امنیتی و ورود دو مرحله‌ای هستند. اگر در بورس تازه‌کار هستید یا یک معامله‌گر باتجربه، محیط کاربری ساده و در عین حال حرفه‌ای ما تمامی نیازهای شما را پوشش می‌دهد. همچنین، با قابلیت <b>پرداخت سود به مانده</b>، حتی پول‌های آزاد در حساب کارگزاری شما نیز در صندوق‌های با درآمد ثابت سرمایه‌گذاری شده و سود آن ماهانه به شما پرداخت می‌شود.
-                        </p>
-                    </div>
-
-                    <!-- Card 3: Funds & ETFs -->
-                    <div class="bg-white p-6 rounded-xl card-shadow space-y-4">
-                        <div class="text-karizma-primary text-3xl">🚀</div>
-                        <h3 class="text-xl font-bold text-karizma-dark">تنوع در صندوق‌های سرمایه‌گذاری (ETF)</h3>
-                        <p class="text-gray-600 text-justify-fa text-base">
-                            کاریزما با ارائه مجموعه‌ای کامل از صندوق‌های سرمایه‌گذاری، مدیریت دارایی را برای شما آسان کرده است. از <b>صندوق‌های سهامی</b> برای کسانی که به دنبال ریسک بیشتر و بازده بالاتر هستند تا <b>صندوق‌های اهرمی</b> برای استفاده از پتانسیل اهرم مالی. برای سرمایه‌گذاری در بازار طلا نیز، <b>صندوق طلا</b> گزینه مناسبی است. با کاریزما، شما به سادگی می‌توانید سبد سرمایه‌گذاری متنوعی تشکیل دهید و بدون نیاز به دانش تخصصی، مدیریت دارایی‌های خود را به تیم متخصص کاریزما بسپارید.
-                        </p>
-                    </div>
-                </div>
-                <div class="text-center pt-6">
-                    <a href="https://axon.charisma.ir/l?mRef=10h6a3" target="_blank" class="inline-block px-8 py-3 text-lg font-semibold text-karizma-dark border-2 border-karizma-dark rounded-full hover:bg-gray-100 transition duration-300">
-                        همین حالا به خانواده ۵۰۰,۰۰۰ نفری کاریزما بپیوندید
-                    </a>
-                </div>
-            </section>
-            
-            <!-- Horizontal Separator -->
-            <div class="border-t border-gray-200"></div>
-
-            <!-- 3. Section: Insurance (بیمه) -->
-            <section class="space-y-10">
-                <h2 class="text-3xl md:text-4xl font-bold text-center text-karizma-dark border-b-4 border-karizma-accent pb-3 max-w-xl mx-auto">
-                    کاریزما بیمه: پوشش کامل برای آرامش شما
-                </h2>
-                <p class="text-lg text-gray-600 text-center max-w-4xl mx-auto">
-                    بخش دوم آرامش مالی شما، <b>پوشش ریسک‌ها</b> است. با کاریزما بیمه، دیگر نیازی به مراجعه حضوری برای مقایسه و خرید بیمه‌نامه ندارید. انواع بیمه‌نامه‌های مورد نیاز خود را <b>به صورت آنلاین</b> مقایسه کنید، بهترین قیمت را پیدا کنید و خسارت خود را بدون دردسر دریافت نمایید. <b>سلامتی، خودرو و دارایی شما تحت پوشش است.</b>
-                </p>
-
-                <div class="grid md:grid-cols-3 gap-8">
-                    
-                    <!-- Insurance 1: Supplementary Health -->
-                    <div class="bg-karizma-light text-white p-6 rounded-xl card-shadow space-y-3 transform hover:scale-[1.02] transition duration-300">
-                        <div class="text-4xl">🏥</div>
-                        <h3 class="text-xl font-bold">بیمه تکمیلی</h3>
-                        <p class="text-gray-200 text-justify-fa text-base">
-                            با این بیمه‌نامه، دیگر نگران هزینه‌های سنگین درمانی و پزشکی نخواهید بود. بیمه تکمیلی کاریزما، هزینه‌های مختلفی مانند <b>بستری، دندان‌پزشکی، جراحی‌های خاص و سرطان</b> را پوشش می‌دهد. سلامتی مهم‌ترین دارایی شماست و ما با ارائه بهترین طرح‌ها، آن را تضمین می‌کنیم.
-                        </p>
-                    </div>
-
-                    <!-- Insurance 2: Third-Party -->
-                    <div class="bg-karizma-light text-white p-6 rounded-xl card-shadow space-y-3 transform hover:scale-[1.02] transition duration-300">
-                        <div class="text-4xl">🚗</div>
-                        <h3 class="text-xl font-bold">بیمه شخص ثالث (اجباری)</h3>
-                        <p class="text-gray-200 text-justify-fa text-base">
-                            این بیمه‌نامه برای تمامی وسایل نقلیه <b>الزامی</b> است. با خرید آنلاین بیمه شخص ثالث از کاریزما، مطمئن باشید که در صورت بروز حادثه، پرداخت <b>خسارت‌های مالی و جانی</b> واردشده به اشخاص ثالث، دیگر دغدغه شما نخواهد بود. مقایسه قیمت‌ها از تمامی شرکت‌های بیمه در اختیار شماست.
-                        </p>
-                    </div>
-
-                    <!-- Insurance 3: Body/Collision -->
-                    <div class="bg-karizma-light text-white p-6 rounded-xl card-shadow space-y-3 transform hover:scale-[1.02] transition duration-300">
-                        <div class="text-4xl">🛡️</div>
-                        <h3 class="text-xl font-bold">بیمه بدنه (پوشش جامع)</h3>
-                        <p class="text-gray-200 text-justify-fa text-base">
-                            برای محافظت از خود وسیله نقلیه در برابر خسارت‌های ناشی از <b>تصادف، آتش‌سوزی، سرقت</b> و سایر موارد، بیمه بدنه ضروری است. با کاریزما، شما می‌توانید خسارت‌های وارد شده به بدنه یا قطعات خودروی خود را به آسانی پوشش دهید و در کوتاه‌ترین زمان ممکن، بدون نیاز به مراجعه حضوری، خسارت خود را دریافت کنید.
-                        </p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- 4. Final CTA & Footer -->
-            <section class="text-center py-10 bg-karizma-dark text-white rounded-2xl card-shadow space-y-6">
-                <h2 class="text-3xl font-bold">همین امروز شروع کنید!</h2>
-                <p class="text-xl max-w-2xl mx-auto">
-                    فرآیند <b>ثبت‌نام آنلاین</b> در کاریزما کمتر از ۲ دقیقه طول می‌کشد و تمام مراحل بدون نیاز به ارسال مدارک و به صورت شبانه‌روزی انجام می‌شود. با کلیک روی لینک زیر، نه تنها به راحتی عضو خانواده بزرگ کاریزما می‌شوید، بلکه از حمایت و مزایای کد معرف من نیز بهره‌مند خواهید شد.
-                </p>
-                <a href="https://axon.charisma.ir/l?mRef=10h6a3" target="_blank" class="inline-block px-12 py-4 text-xl font-bold bg-karizma-accent text-karizma-dark rounded-full shadow-xl hover:bg-emerald-400 transition duration-300">
-                    فعال‌سازی حساب کاربری من
-                </a>
-                <p class="text-sm pt-4">پشتیبانی: ۰۲۱-۴۱۰۰۰</p>
-            </section>
-
-        </main>
-
-        <!-- Footer -->
-        <footer class="w-full bg-gray-100 py-6 mt-12 text-center text-sm text-gray-500">
-            <p>
-                کلیه خدمات مالی و بیمه‌ای از طریق گروه مالی کاریزما ارائه می‌شود. | طراحی شده با هدف معرفی خدمات برتر سرمایه‌گذاری.
-            </p>
-        </footer>
-    </div>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#" aria-label="کاریزما"><span class="mark">ک</span><span>کاریزما</span></a>
+      <span class="tag">انتخاب آگاهانه، شروع ساده</span>
+    </header>
+    <main>
+      <section class="intro">
+        <span class="eyebrow">مسیرهای دسترسی به کاریزما</span>
+        <h1>کمتر بخوانید.<br>مستقیم انتخاب کنید.</h1>
+        <p>برای ورود به کاریزما یا مشاهده مسیر خرید مس به‌صورت کاغذی، یکی از گزینه‌های زیر را انتخاب کنید.</p>
+      </section>
+      <section class="cards" aria-label="گزینه‌های کاریزما">
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h2>ورود به کاریزما</h2>
+          <p>برای آشنایی با خدمات و ساخت حساب در پلتفرم کاریزما، از لینک اختصاصی زیر وارد شوید.</p>
+          <a class="btn" href="https://partners.charisma.ir/l?ref=10h6a3" target="_blank" rel="noopener noreferrer">ورود به کاریزما <span aria-hidden="true">←</span></a>
+        </article>
+        <article class="card copper">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h2>خرید مس (کاغذی)</h2>
+          <p>برای مشاهده مسیر خرید مس به‌صورت کاغذی، از لینک اختصاصی این بخش استفاده کنید.</p>
+          <a class="btn" href="https://l.charisma.ir/j4tf" target="_blank" rel="noopener noreferrer">مشاهده خرید مس <span aria-hidden="true">←</span></a>
+        </article>
+      </section>
+      <p class="fine">پیش از هر تصمیم مالی، شرایط، هزینه‌ها، ریسک‌ها و جزئیات محصول را در وب‌سایت ارائه‌دهنده بررسی کنید.</p>
+    </main>
+    <footer>این صفحه برای معرفی لینک‌های دسترسی تهیه شده است و وابسته به وب‌سایت رسمی کاریزما نیست.</footer>
+  </div>
 </body>
 </html>
